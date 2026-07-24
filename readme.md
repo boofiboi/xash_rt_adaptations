@@ -21,13 +21,9 @@ Half-Life SDK branch: [hlsdk_portable](https://github.com/FWGS/hlsdk-portable/tr
 
   
 
-- [ ] All maps playable through to the end
-
-  
+- [x] All maps playable through to the end
 
 - [ ] PBR defined materials
-
-  
 
 - [ ] Realistic lightning
 
@@ -35,14 +31,12 @@ Half-Life SDK branch: [hlsdk_portable](https://github.com/FWGS/hlsdk-portable/tr
 
 - [ ] Proper usage of xash-rt functions and features
 
-  
+- [ ] Vis fixes in lvl21
+
+- [ ] Missing bed texture in lvl1 (It exists, the game refuses to use it :/)
 
 - [ ] Map optimization using bspguy + Blender for proper playablity (Some stuff included in maps might not work in xash-rt)
 
-  
-
 - [x] Fix menu icons and styling (Title text in the main menu is missing, icons in the options are also missing.)
-
-  
 
 - [x] Live menu backgrounds

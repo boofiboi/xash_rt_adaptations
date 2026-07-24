@@ -1019,5 +1019,6 @@
         ,{"textureName":"#maps/c1a3yellow.mip"      ,"emissiveMult":0.1,"lightIntensity":100,"lightColor":[245, 160, 50 ]}
         ,{"textureName":"#maps/+a~tnnl_lgt2.mip", "emissiveMult":0.5,"lightIntensity":1000,"lightColor":[255,240,255]}
         ,{"textureName":"#maps/+a~fifts_lght5.mip", "emissiveMult":0.5,"lightIntensity":100,"lightColor":[255,240,255]}
+        ,{"textureName":"#maps/+a~fifts_lght01.mip", "emissiveMult":0.5,"lightIntensity":100,"lightColor":[255,240,255]}
     ]
 }
