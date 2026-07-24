@@ -1,6 +1,6 @@
 # Xash-RT Adaptations
 
-### This is a collection of Half-Life mod adaptations to the [Xash-RT](https://github.com/sultim-t/xash-rt) engine created by me.
+### This is a collection of my Half-Life mod adaptations to the [Xash-RT](https://github.com/sultim-t/xash-rt) engine.
 ### These will never be perfect (Most of them are passion projects, and I am not a professional), but they should be playable and enjoyable by most.
 
 
